@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Nomo palette mapped to shadcn tokens (HSL) */
+    --background: 48 17% 94%; /* paper #F3F2EE */
+    --foreground: 224 80% 4%; /* ink #010510 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 80% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 80% 4%;
+
+    --primary: 222 100% 50%; /* blue #004CFF */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 12% 90%;
+    --secondary-foreground: 224 40% 12%;
+
+    --muted: 40 12% 91%;
+    --muted-foreground: 230 6% 45%;
+
+    --accent: 222 100% 96%;
+    --accent-foreground: 222 100% 40%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 10% 86%;
+    --input: 40 10% 84%;
+    --ring: 222 100% 50%;
+
+    --ink: 224 80% 4%;
+    --paper: 48 17% 94%;
+
+    /* sidebar (dark, on-brand) */
+    --sidebar: 224 80% 4%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-muted: 230 10% 62%;
+    --sidebar-border: 226 24% 14%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  /* subtle dotted grid used on brand panels */
+  .brand-grid {
+    background-image: radial-gradient(
+      hsl(0 0% 100% / 0.06) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+}
